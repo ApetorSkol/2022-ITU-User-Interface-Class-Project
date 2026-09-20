@@ -1,2 +1,3 @@
 # 2022 ITU Tvorba uzivatelskeho rozhrani
-Projekt vytvara webovu stranku pre imaginarnu firmu zaoberajucou sa Wellnesom.
+
+Repo obsahuje pracu za semester na predmete ITU. Repo obsahuje projekt, slidy z prednasok a niektore materialy z cviceni.
