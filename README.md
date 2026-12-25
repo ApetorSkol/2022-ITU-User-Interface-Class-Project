@@ -1,3 +1,4 @@
-# 2022 ITU Tvorba uzivatelskeho rozhrani
+# 2022 User Interface Design
 
-Repo obsahuje pracu za semester na predmete ITU. Repo obsahuje projekt, slidy z prednasok a niektore materialy z cviceni.
+Repo contains project where we created User Interface for managing beauty services. 
+I also added work that we did on seminars and lecture slides.
